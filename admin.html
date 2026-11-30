@@ -22,7 +22,11 @@
                 <label for="adminEmail">Email</label>
                 <input id="adminEmail" type="email" placeholder="Email admin" autocomplete="username" required>
                 <label for="adminPassword">Kata sandi</label>
-                <input id="adminPassword" type="password" placeholder="Kata sandi admin" autocomplete="current-password" required>
+                <div class="password-field">
+                    <input id="adminPassword" type="password" placeholder="Kata sandi admin" autocomplete="new-password" required>
+                    <button type="button" id="togglePassword" class="password-toggle" aria-pressed="false">Tampilkan</button>
+                </div>
+                <small class="password-hint">Pastikan tanda seru (!) ikut dimasukkan di akhir kata sandi.</small>
                 <button type="submit" id="adminLoginButton">Masuk</button>
             </form>
             <p id="adminLoginStatus" class="admin-status" role="status" aria-live="polite"></p>

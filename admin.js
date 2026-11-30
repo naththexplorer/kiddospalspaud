@@ -161,6 +161,14 @@
         setStatus('adminLoginStatus', 'Kamu sudah keluar.', 'success');
     });
 
+    $('togglePassword').addEventListener('click', event => {
+        const password = $('adminPassword');
+        const visible = password.type === 'password';
+        password.type = visible ? 'text' : 'password';
+        event.currentTarget.textContent = visible ? 'Sembunyikan' : 'Tampilkan';
+        event.currentTarget.setAttribute('aria-pressed', String(visible));
+    });
+
     if (token) {
         showNotes(true);
         loadNotes();

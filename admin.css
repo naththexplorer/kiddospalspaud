@@ -43,6 +43,10 @@
     font-weight: 700;
 }
 .admin-login-panel button { width: 100%; margin-top: 8px; }
+.password-field { display: flex; align-items: center; gap: 8px; }
+.password-field input { min-width: 0; flex: 1; }
+.admin-login-panel .password-field .password-toggle { width: auto; flex: 0 0 auto; padding: 12px; background: #e0e7ff; color: #3730a3; font-size: 14px; }
+.password-hint { display: block; margin: -6px 0 12px; color: #64748b; font-size: 13px; }
 .admin-status { min-height: 1.4em; color: #4b5563; font-size: 14px !important; }
 .admin-status.error { color: #b91c1c; }
 .admin-status.success { color: #047857; }
